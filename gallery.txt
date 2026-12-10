@@ -1,0 +1,97 @@
+{
+  "name": "🔆 Reverie QX Scripts",
+  "description": "Reverie の Quantumult X 脚本任务仓库",
+  "task": [
+    {
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/kong1.js, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/YouTube_04.png, tag=YouTube 净化, enabled=false",
+      "addons": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/Youtube.snippet, tag=YouTube 净化, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ad(7).png, update-interval=172800, opt-parser=false, enabled=true"
+    },
+    {
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/kong2.js, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ximalaya.png, tag=喜马拉雅 净化, enabled=false",
+      "addons": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/Ximalaya.conf, tag=喜马拉雅 净化, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ad(7).png, update-interval=172800, opt-parser=false, enabled=true"
+    },
+    {
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/kong.js, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/CaiNiaoGuoGuo.png, tag=菜鸟裹裹 净化, enabled=false",
+      "addons": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/CainiaoAds.conf, tag=菜鸟裹裹 净化, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ad(7).png, update-interval=172800, opt-parser=false, enabled=true"
+    },
+    {
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/Google_Chinese_Redirect.js, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Google_03.png, tag=Google 自动中文跳转, enabled=false",
+      "addons": "https://raw.githubusercontent.com/reverie1988/QX/main/Rewrite/GoogleCN.snippet, tag=Google 自动中文跳转, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Google_03.png, update-interval=172800, opt-parser=false, enabled=true"
+    },
+    {
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/X_Chinese_Redirect.js, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Twitter_02.png, tag=X 自动中文跳转, enabled=false",
+      "addons": "https://raw.githubusercontent.com/reverie1988/QX/main/Rewrite/TwitterCN.snippet, tag=X 自动中文跳转, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Twitter_04.png, update-interval=172800, opt-parser=false, enabled=true"
+    },
+    {
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/YouTube_Chinese_Redirect.js, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/YouTube_04.png, tag=YouTube 自动中文跳转, enabled=false",
+      "addons": "https://raw.githubusercontent.com/reverie1988/QX/main/Rewrite/YouTubeCN.snippet, tag=YouTube 自动中文跳转, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/YouTube_04.png, update-interval=172800, opt-parser=false, enabled=true"
+    },
+    {
+      "config": "3 5,21 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/PingMe.js, img-url=https://raw.githubusercontent.com/reverie1988/QX/main/Icon/PingMe.png, tag=PingMe签到, enabled=true",
+      "addons": "https://raw.githubusercontent.com/reverie1988/QX/main/Rewrite/PingMe.snippet, tag=PingMe 账号提取, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/05icon/chaxun(2).png, update-interval=172800, opt-parser=false, enabled=true"
+    },
+    {
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/PingMe账号查删.js, img-url=https://raw.githubusercontent.com/reverie1988/QX/main/Icon/PingMe.png, tag=PingMe查删, enabled=false"
+    },
+    {
+      "config": "37 6,21 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/WeTalk.js, img-url=https://raw.githubusercontent.com/reverie1988/QX/main/Icon/wetalk.png, tag=WeTalk签到, enabled=true",
+      "addons": "https://raw.githubusercontent.com/reverie1988/QX/main/Rewrite/WeTalk.snippet, tag=WeTalk 账号提取, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/05icon/chaxun(2).png, update-interval=172800, opt-parser=false, enabled=true"
+    },
+    {
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/WeTalk账号查删.js, img-url=https://raw.githubusercontent.com/reverie1988/QX/main/Icon/wetalk.png, tag=WeTalk查删, enabled=false"
+    },
+    {
+      "config": "4 3 1 * * * https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/GLaDOS_Task.js, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/GlaDos.png, tag=GLaDOS签到, enabled=false",
+      "addons": "https://raw.githubusercontent.com/reverie1988/QX/main/Rewrite/GLaDOS.snippet, tag=GLaDOS 账号提取, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/GlaDos.png, update-interval=172800, opt-parser=false, enabled=true"
+    },
+    {
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/GLaDOS账号查删.js, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/GlaDos.png, tag=GLaDOS查删, enabled=false"
+    },
+    {
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/DCTX.js, img-url=https://raw.githubusercontent.com/reverie1988/QX/main/Icon/dachao.png, tag=大潮主脚本（下载本地）, enabled=false"
+    },
+    {
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/DC_Member_Store.js, img-url=https://raw.githubusercontent.com/reverie1988/QX/main/Icon/dachao.png, tag=大潮member提取器, enabled=false",
+      "addons": "https://raw.githubusercontent.com/reverie1988/QX/main/Rewrite/大潮member提取器.snippet, tag=大潮 账号提取, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/05icon/chaxun(2).png, update-interval=172800, opt-parser=false, enabled=true"
+    },
+    {
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/DCTX账号查删.js, img-url=https://raw.githubusercontent.com/reverie1988/QX/main/Icon/dachao.png, tag=大潮查删, enabled=false"
+    },    
+    {
+      "config": "30 0 * * * https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/ZAJK.js, img-url=https://raw.githubusercontent.com/reverie1988/QX/main/Icon/zhongan.png, tag=众安健康签到, enabled=true",
+      "addons": "https://raw.githubusercontent.com/reverie1988/QX/main/Rewrite/ZAJK.snippet, tag=众安健康 账号提取, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/05icon/chaxun(2).png, update-interval=172800, opt-parser=false, enabled=true"
+    },
+    {
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/ZAJK账号查删.js, img-url=https://raw.githubusercontent.com/reverie1988/QX/main/Icon/zhongan.png, tag=众安健康查删, enabled=true"
+    },
+    {
+      "config": "26 3 * * * https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/JueJin.js, img-url=https://raw.githubusercontent.com/reverie1988/QX/main/Icon/juejin.png, tag=稀土掘金签到, enabled=true",
+      "addons": "https://raw.githubusercontent.com/reverie1988/QX/main/Rewrite/JueJin.snippet, tag=稀土掘金 账号提取, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/05icon/chaxun(2).png, update-interval=172800, opt-parser=false, enabled=true"
+    },
+    {
+      "config": "26 6 * * * https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/JLC_QX.js, img-url=https://raw.githubusercontent.com/reverie1988/QX/main/Icon/jialichuang.png, tag=嘉立创签到, enabled=true",
+      "addons": "https://raw.githubusercontent.com/reverie1988/QX/main/Rewrite/JLC.snippet, tag=嘉立创 账号提取, img-url=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/05icon/chaxun(2).png, update-interval=172800, opt-parser=false, enabled=true"
+    },
+    {
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/JLC_Manage_QX.js, img-url=https://raw.githubusercontent.com/reverie1988/QX/main/Icon/jialichuang.png, tag=嘉立创查删, enabled=true"
+    },
+    {
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/山东今日油价.js, img-url=https://raw.githubusercontent.com/reverie1988/QX/main/Icon/SINOPEC.png, tag=山东今日油价, enabled=false"
+    },
+    {
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/节点检测.js, img-url=https://raw.githubusercontent.com/reverie1988/QX/main/Icon/chaxun(2).png, tag=节点检测, enabled=true"
+    },
+    {
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/节点纯净度查询.js, img-url=https://raw.githubusercontent.com/reverie1988/QX/main/Icon/IPLC.png, tag=节点纯净度查询, enabled=true"
+    },
+    {
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/流媒体解锁查询.js, img-url=https://raw.githubusercontent.com/reverie1988/QX/main/Icon/Unlock.png, tag=流媒体解锁查询, enabled=true"
+    },
+    {
+      "config": "8 6 * * * https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/每天60s读懂世界.js, img-url=https://raw.githubusercontent.com/reverie1988/QX/main/Icon/NEWS.png, tag=每天60s读懂世界, enabled=true"
+    },
+    {
+      "config": "0 6 * * * https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/全球新闻速览.js, img-url=https://raw.githubusercontent.com/reverie1988/QX/main/Icon/CNN.png, tag=全球新闻速览, enabled=true"
+    }
+  ]
+}
