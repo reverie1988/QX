@@ -11,19 +11,19 @@
       "addons": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/Ximalaya.conf, tag=喜马拉雅 净化, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ad(7).png, update-interval=172800, opt-parser=false, enabled=true"
     },
     {
-      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/kong.js, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/CaiNiaoGuoGuo.png, tag=菜鸟裹裹 净化, enabled=false",
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/kong3.js, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/CaiNiaoGuoGuo.png, tag=菜鸟裹裹 净化, enabled=false",
       "addons": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/CainiaoAds.conf, tag=菜鸟裹裹 净化, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ad(7).png, update-interval=172800, opt-parser=false, enabled=true"
     },
     {
-      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/kong.js, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/DiDiBike.png, tag=滴滴打车 净化, enabled=false",
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/kong4.js, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/DiDiBike.png, tag=滴滴打车 净化, enabled=false",
       "addons": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/Didichuxing.snippet, tag=滴滴打车 净化, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ad(7).png, update-interval=172800, opt-parser=false, enabled=true"
     },
     {
-      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/kong.js, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xianyu.png, tag=闲鱼 净化, enabled=false",
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/kong5.js, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xianyu.png, tag=闲鱼 净化, enabled=false",
       "addons": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/AdBlock/GoofishAds.conf, tag=闲鱼 净化, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ad(7).png, update-interval=172800, opt-parser=false, enabled=true"
     },
     {
-      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/kong.js, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Spotify_01.png, tag=Spotify 会员, enabled=false",
+      "config": "event-interaction https://raw.githubusercontent.com/reverie1988/QX/main/Scripts/kong6.js, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Spotify_01.png, tag=Spotify 会员, enabled=false",
       "addons": "https://raw.githubusercontent.com/app2smile/rules/master/module/spotify.conf, tag=Spotify 会员, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Spotify_05.png, update-interval=172800, opt-parser=false, enabled=true"
     },
     {
